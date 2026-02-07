@@ -1,0 +1,6 @@
+# Dependencies are declared in pyproject.toml.
+# Install the package (recommended):  pip install -e .
+# Or install deps only:  pip install numpy sounddevice
+
+numpy>=1.20
+sounddevice>=0.4
